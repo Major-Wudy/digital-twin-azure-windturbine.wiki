@@ -10,6 +10,6 @@ In the course of a PStA, a prototypical implementation of a digital twin is to b
 # Time frame
 The implementation and the paper should be completed in the winter semester 24/25.
 
-- *Interm presentation.* 19.12.2024
-- *Submission:* 16.01.2024
-- *Final presentation:* 23.01.2024
+- **Interm presentation:** 19.12.2024
+- **Submission:** 16.01.2024
+- **Final presentation:** 23.01.2024
