@@ -3,7 +3,7 @@ To map a digital twin with calculations and simulations, a model function with a
 
 # Prerequisites
 ## historical data
-| Windgeschwindigkeit v | Cp    | Leistung in KW |
+| Windspeed v | Cp    | Power in KW |
 | --------------------- | ----- | -------------- |
 | 3                     | 0.180 | 7.43           |
 | 3.5                   | 0.280 | 17.11          |
