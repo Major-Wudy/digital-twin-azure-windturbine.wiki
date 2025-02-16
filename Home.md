@@ -3,8 +3,8 @@ In the course of a PStA, a prototypical implementation of a digital twin is to b
 
 # Team
 
-[Lucas Weiss](mailto:lucas.weiss@stud.th-rosenheim.de)
-[Raphael Wudy](mailto:raphael.wudy@stud.th-rosenheim.de)
+- [Lucas Weiss](mailto:lucas.weiss@stud.th-rosenheim.de)
+- [Raphael Wudy](mailto:raphael.wudy@stud.th-rosenheim.de)
 
 
 Time frame
